@@ -1,6 +1,7 @@
 package edu.ksu.redchess;
 import com.github.bhlangonijr.chesslib.*;
 import com.github.bhlangonijr.chesslib.move.Move;
+import com.github.bhlangonijr.chesslib.Board;
 import java.util.*;
 
 
@@ -22,7 +23,19 @@ public final class GameSession {
 
   /** Reads a square for rendering; Piece.NONE means empty. */
   public Piece piece(Square square) {
+    //Piece test = board.getPiece(square);
+
     return board.getPiece(square);
+  }
+
+//To move pieces you need to create a board using fen notation.
+  public void loadBoard(String fen){
+    board.loadFromFen(fen);
+  }
+
+  public String getFEN(){
+    System.out.println(board.getFen());
+    return board.getFen();
   }
 
   /** Reads whose turn it is; ChessLib changes this after a successful move. */
