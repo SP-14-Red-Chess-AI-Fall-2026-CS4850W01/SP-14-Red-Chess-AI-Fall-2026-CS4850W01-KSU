@@ -7,7 +7,7 @@
 <dependencies>
 <!-- Board state and chess rules; our MinimaxEngine supplies AI decisions. -->
 <dependency><groupId>com.github.bhlangonijr</groupId><artifactId>chesslib</artifactId><version>1.3.7</version></dependency>
-<!-- Networking functions -->
+<!-- Networking functions for Online PVP -->
 <dependency><groupId>org.java-websocket</groupId><artifactId>Java-WebSocket</artifactId><version>1.5.7</version></dependency>
 <!-- Helps convert Java objects into JSON and back into Java objects for server communications  -->
 <dependency><groupId>com.fasterxml.jackson.core</groupId><artifactId>jackson-databind</artifactId><version>2.20.1</version></dependency>
