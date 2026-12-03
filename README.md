@@ -2,16 +2,38 @@
 
 Java 17 desktop prototype for CS4850, using JavaFX and ChessLib 1.3.7.
 
-                                    Team Members and Core Responsibilities
-              <img src="SP-14%20Member%20Headshots/Nick%20L%20Headshot.png" alt="Nick L Headshot" width="400"> 
-              ![Nick L Headshot](SP-14%20Member%20Headshots/Nick%20L%20Headshot.png)
-
-              <img src="SP-14%20Member%20Headshots/Nathanael%20T%20Headshot.png" alt="Nathanael T Headshot" width="400"> 
-                  Nicholas Lionetti                                       Nathanael Tappin    
-    Meetings, submissions, core rules, integration              Architecture, AI engine, self-play       
-
-                  Nicholas Spaulding                                        Jose Cortes
-    JavaFX UI, game modes, release packaging, AI engine     SRS/SDD, test coordination, final documentation    
+  <table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com">
+        <img src="https://github.com/user-attachments/assets/bbc2f551-662a-404d-a2e2-8948777f3624" width="120px;" alt="Member 1"/><br />
+        <sub><b>Nicholas Lionetti</b></sub>
+      </a><br />
+      <sub>Developer</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com">
+        <img src="https://github.com/user-attachments/assets/2357270d-116d-4b51-9eaf-84c8a8f7b4ab" width="120px;" alt="Member 2"/><br />
+        <sub><b>Nathanael Tappin</b></sub>
+      </a><br />
+      <sub>Developer</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com">
+        <img src="https://github.com/user-attachments/assets/6fbe4f1e-a6ba-422d-9840-cf9655445229" width="120px;" alt="Member 3"/><br />
+        <sub><b>Nicholas Spaulding</b></sub>
+      </a><br />
+      <sub>Developer</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com">
+        <img src="https://github.com/user-attachments/assets/25244507-20bf-41bb-b6ad-0e5574bf698c" width="120px;" alt="Member 4"/><br />
+        <sub><b>Jose Cortes</b></sub>
+      </a><br />
+      <sub>Tester and Documentation</sub>
+    </td>
+  </tr>
+</table>
 
 ## Links to our Documentation
 Repository Link: https://github.com/SP-14-Red-Chess-AI-Fall-2026-CS4850W01/SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU 
