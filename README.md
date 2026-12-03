@@ -1,7 +1,9 @@
 # SP-14 Red — Chess Game with AI
 
+Java 17 desktop prototype for CS4850, using JavaFX and ChessLib 1.3.7.
+
                                     Team Members and Core Responsibilities
-                                    
+              <img src="SP-14 Member Headshots/Nick L Headshot.png" alt="Nick L Headshot" width="400">![Nick L Headshot](SP-14-Member-Headshots/Nick-L-Headshot.png)       
                   Nicholas Lionetti                                       Nathanael Tappin    
     Meetings, submissions, core rules, integration              Architecture, AI engine, self-play       
 
@@ -10,11 +12,10 @@
 
 ## Links to our Documentation
 Repository Link: https://github.com/SP-14-Red-Chess-AI-Fall-2026-CS4850W01/SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU 
+
 Presentation Link: (Tentative Youtube Link)
+
 Report Link: (Link to Final Report PDF)
-
-
-Java 17 desktop prototype for CS4850, using JavaFX and ChessLib 1.3.7.
 
 ## Run locally
 
