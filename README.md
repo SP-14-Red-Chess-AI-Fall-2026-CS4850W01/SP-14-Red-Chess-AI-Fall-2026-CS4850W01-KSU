@@ -3,7 +3,10 @@
 Java 17 desktop prototype for CS4850, using JavaFX and ChessLib 1.3.7.
 
                                     Team Members and Core Responsibilities
-              <img src="SP-14 Member Headshots/Nick L Headshot.png" alt="Nick L Headshot" width="400">![Nick L Headshot](SP-14-Member-Headshots/Nick-L-Headshot.png)       
+              <img src="SP-14%20Member%20Headshots/Nick%20L%20Headshot.png" alt="Nick L Headshot" width="400"> 
+              ![Nick L Headshot](SP-14%20Member%20Headshots/Nick%20L%20Headshot.png)
+
+              <img src="SP-14%20Member%20Headshots/Nathanael%20T%20Headshot.png" alt="Nathanael T Headshot" width="400"> 
                   Nicholas Lionetti                                       Nathanael Tappin    
     Meetings, submissions, core rules, integration              Architecture, AI engine, self-play       
 
