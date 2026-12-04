@@ -5,29 +5,29 @@ Java 17 desktop prototype for CS4850, using JavaFX and ChessLib 1.3.7.
   <table>
   <tr>
     <td align="center">
-      <a href="https://github.com">
-        <img src="https://github.com/user-attachments/assets/bbc2f551-662a-404d-a2e2-8948777f3624" width="120px;" alt="Member 1"/><br />
+      <a href="https://github.com/Flecherth">
+        <img src="https://github.com/user-attachments/assets/bbc2f551-662a-404d-a2e2-8948777f3624" width="120px;" alt="Nicholas Lionetti"/><br />
         <sub><b>Nicholas Lionetti</b></sub>
       </a><br />
       <sub>Developer</sub>
     </td>
     <td align="center">
-      <a href="https://github.com">
-        <img src="https://github.com/user-attachments/assets/2357270d-116d-4b51-9eaf-84c8a8f7b4ab" width="120px;" alt="Member 2"/><br />
+      <a href="https://github.com/CertifiedLikenessUtility">
+        <img src="https://github.com/user-attachments/assets/2357270d-116d-4b51-9eaf-84c8a8f7b4ab" width="120px;" alt="Nathanael Tappin"/><br />
         <sub><b>Nathanael Tappin</b></sub>
       </a><br />
       <sub>Developer</sub>
     </td>
     <td align="center">
-      <a href="https://github.com">
-        <img src="https://github.com/user-attachments/assets/6fbe4f1e-a6ba-422d-9840-cf9655445229" width="120px;" alt="Member 3"/><br />
+      <a href="https://github.com/Lord-Butter">
+        <img src="https://github.com/user-attachments/assets/6fbe4f1e-a6ba-422d-9840-cf9655445229" width="120px;" alt="Nicholas Spaulding"/><br />
         <sub><b>Nicholas Spaulding</b></sub>
       </a><br />
       <sub>Developer</sub>
     </td>
     <td align="center">
-      <a href="https://github.com">
-        <img src="https://github.com/user-attachments/assets/25244507-20bf-41bb-b6ad-0e5574bf698c" width="120px;" alt="Member 4"/><br />
+      <a href="https://github.com/jcortes28-hash">
+        <img src="https://github.com/user-attachments/assets/25244507-20bf-41bb-b6ad-0e5574bf698c" width="120px;" alt="Jose Cortes"/><br />
         <sub><b>Jose Cortes</b></sub>
       </a><br />
       <sub>Tester and Documentation</sub>
@@ -36,7 +36,7 @@ Java 17 desktop prototype for CS4850, using JavaFX and ChessLib 1.3.7.
 </table>
 
 ## Links to our Documentation
-Repository Link: https://github.com/SP-14-Red-Chess-AI-Fall-2026-CS4850W01/SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU 
+Repository Link: https://github.com/SP-14-Red-Chess-AI-Fall-2026-CS4850W01/SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU
 
 Presentation Link: (Tentative Youtube Link)
 
