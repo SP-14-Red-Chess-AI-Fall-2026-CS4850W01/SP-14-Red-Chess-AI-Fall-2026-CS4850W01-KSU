@@ -1,3 +1,8 @@
-C:\Users\nicks\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\edu\ksu\redchess\ChessApp.java
-C:\Users\nicks\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\edu\ksu\redchess\GameSession.java
-C:\Users\nicks\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\edu\ksu\redchess\MinimaxEngine.java
+C:\Users\nicka\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\edu\ksu\redchess\ChessApp.java
+C:\Users\nicka\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\edu\ksu\redchess\GameSession.java
+C:\Users\nicka\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\edu\ksu\redchess\MinimaxEngine.java
+C:\Users\nicka\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\networking\ChessServer.java
+C:\Users\nicka\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\networking\GameManager.java
+C:\Users\nicka\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\networking\GameMessage.java
+C:\Users\nicka\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\networking\MultiplayerEngine.java
+C:\Users\nicka\IdeaProjects\SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU\SP-14-Red-Chess-AI-Commented\SP-14-Red-Chess-AI\src\main\java\networking\ServerMain.java
