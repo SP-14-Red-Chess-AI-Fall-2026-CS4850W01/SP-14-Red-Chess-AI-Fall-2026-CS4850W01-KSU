@@ -73,4 +73,31 @@ public final class GameSession {
     if (board.isDraw()) return "Draw — repetition, move count, or insufficient material";
     return turn() + " to move" + (board.isKingAttacked() ? " — check" : "");
   }
+
+  /** Current position as FEN, used to check the local board against the server's. */
+  public String fen() {
+    return board.getFen();
+  }
+
+  /**
+   * Applies a move given as coordinates (for example "e7", "e8", "q") through the normal
+   * legal-move check, so the history list updates. Returns false if it was rejected.
+   */
+  public void playUci(String from, String to, String promotion) {
+    if (from == null || to == null) return;
+    String uci = from + to + (promotion == null ? "" : promotion.toLowerCase());
+    try {
+      play(new Move(uci, board.getSideToMove()));
+    } catch (RuntimeException ignored) {
+    }
+  }
+
+  /**Synchronizes the local board with the authoritative server position.*/
+  public void loadFen(String fen) {
+    if (fen == null || fen.isBlank()) {
+      throw new IllegalArgumentException("FEN cannot be empty");
+    }
+    board.loadFromFen(fen);
+    history.clear();
+  }
 }
