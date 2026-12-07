@@ -30,8 +30,8 @@ import javafx.application.Platform;
  * chess state. Extract a separate controller here if the UI grows.
  */
 public class ChessApp extends Application {
-  int boardSizeCol = 8;
-  int boardSizeRows = 8;
+  private final int boardSizeCol = 8;
+  private final int boardSizeRows = 8;
   final Square[][] squareValues = new Square[8][8];
 
   // Live session and the controls that display it. Array indices match ChessLib A1..H8.
