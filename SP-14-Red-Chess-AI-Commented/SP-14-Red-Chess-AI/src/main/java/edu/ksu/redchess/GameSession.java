@@ -23,7 +23,7 @@ public final class GameSession {
 
   /** Reads a square for rendering; Piece.NONE means empty. */
   public Piece piece(Square square) {
-    //Piece test = board.getPiece(square);
+
 
     return board.getPiece(square);
   }
