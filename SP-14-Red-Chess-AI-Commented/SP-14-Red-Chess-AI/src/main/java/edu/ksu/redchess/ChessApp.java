@@ -30,13 +30,18 @@ import javafx.application.Platform;
  * chess state. Extract a separate controller here if the UI grows.
  */
 public class ChessApp extends Application {
+  int boardSizeCol = 8;
+  int boardSizeRows = 8;
+  final Square[][] squareValues = new Square[8][8];
+
   // Live session and the controls that display it. Array indices match ChessLib A1..H8.
   private GameSession game = new GameSession();
-  private final Button[] squares = new Button[64];
+  private Button[][] squares = new Button[boardSizeRows][boardSizeCol];;
   private final Label status = new Label();
   private final TextArea history = new TextArea();
   private final ComboBox<String> mode = new ComboBox<>();
   private final ComboBox<Side> humanSide = new ComboBox<>();
+  private final ComboBox<ChessEngine> chessEngines = new ComboBox<>();
   private final ComboBox<Integer> depth = new ComboBox<>();
   private final Button pause = new Button("Pause");
   private MultiplayerEngine multiplayer;
@@ -73,6 +78,7 @@ public class ChessApp extends Application {
   private String activeMode = "Player vs Player";
   private Side activeHumanSide = Side.WHITE;
   private int activeDepth = 2;
+  private ChessEngine activeEngine = new MinimaxEngine();
 
   /** Builds controls, connects event handlers, and renders the initial local PvP game. */
   public void start(Stage stage) {
@@ -83,8 +89,29 @@ public class ChessApp extends Application {
     humanSide.setValue(Side.WHITE);
     depth.getItems().addAll(1, 2, 3);
     depth.setValue(2);
+    chessEngines.getItems().addAll(new MinimaxEngine(activeHumanSide), new AggressiveEngine(activeHumanSide), new DefensiveEngine(activeHumanSide));
+    chessEngines.setValue(activeEngine);
     Button fresh = new Button("New Game");
     fresh.setOnAction(e -> newGame());
+
+    //Puts Square.values() in a 2D array
+    int squareValue1DIndex = 0;
+
+    for (int i = 0; i< squareValues.length; i++){
+      for (int j = 0; j<squareValues[0].length; j++){
+        squareValues[i][j] = Square.values()[squareValue1DIndex];
+        if(squareValue1DIndex < 64){
+          squareValue1DIndex++;
+        }
+
+        System.out.print(squareValues[i][j] + " ");
+
+      }
+
+      System.out.println();
+    }
+
+
     // Pausing invalidates a running search; resuming schedules a fresh search of this position.
     pause.setOnAction(
         e -> {
@@ -96,16 +123,19 @@ public class ChessApp extends Application {
     // 2. Display rank 8 at the top and rank 1 at the bottom (White's perspective).
     // ChessLib uses A1=0, B1=1, ..., H8=63; grid row 0 corresponds to rank 8.
     GridPane board = new GridPane();
-    for (int rank = 7; rank >= 0; rank--)
-      for (int file = 0; file < 8; file++) {
-        int index = rank * 8 + file;
+    for(int rank = 0; rank < boardSizeRows; rank++){
+      for(int file = 0; file <boardSizeCol; file++){
+        int i = rank;
+        int j = file;
         Button button = new Button();
-        squares[index] = button;
+        squares[rank][file] = button;
         button.setPrefSize(68, 68);
         button.setMinSize(68, 68);
-        button.setOnAction(e -> click(Square.values()[index]));
-        board.add(button, file, 7 - rank);
+        button.setOnAction(e -> click(squareValues[i][j]));
+
+        board.add(button, file, boardSizeRows - 1 - rank);
       }
+    }
     // 3. Place the board beside configuration, status, and read-only move history.
     status.setWrapText(true);
     history.setEditable(false);
@@ -116,7 +146,7 @@ public class ChessApp extends Application {
     VBox side =
         new VBox(10, new Label("Settings apply with New Game"), mode,
             new Label("Human side"), humanSide,
-            new Label("AI search depth"), depth, fresh, pause, status,
+            new Label("AI search depth"), depth, chessEngines ,fresh, pause, status,
             new Label("Server address"), serverInput,createOnline, gameIdInput, joinOnline,
             new Label("Move history (coordinate notation)"),
             history);
@@ -214,6 +244,7 @@ public class ChessApp extends Application {
     activeMode = mode.getValue();
     activeHumanSide = humanSide.getValue();
     activeDepth = depth.getValue();
+    activeEngine = chessEngines.getValue();
     refresh();
     schedule();
   }
@@ -255,7 +286,7 @@ public class ChessApp extends Application {
     Task<Move> task =
         new Task<>() {
           protected Move call() {
-            return new MinimaxEngine().choose(snapshot, limit);
+            return activeEngine.choose(snapshot, limit);
           }
         };
     search = task;
@@ -303,28 +334,42 @@ public class ChessApp extends Application {
           .forEach(m -> destinations.add(m.getTo()));
     // 2. Draw each piece and coordinate. Gold=selected, green=legal destination.
     // Disable board input during AI turns, pauses, searches, and terminal positions.
-    for (int i = 0; i < 64; i++) {
-      Square square = Square.values()[i];
-      Button button = squares[i];
-      String color =
-          square == selected
-              ? "#e5bb48"
-              : destinations.contains(square)
-                  ? "#8fbf75"
-                  : ((i / 8 + i % 8) % 2 == 0 ? "#8c6260" : "#f1ded0");
-      button.setText(symbol(game.piece(square)) + "\n" + square.name().toLowerCase());
-      button.setStyle(
-          "-fx-font-size: 22; -fx-text-fill: #101010; -fx-background-color: "
-              + color
-              + "; -fx-background-radius: 0;");
-      boolean disableBoard;
-      if (onlineGame) {
-        disableBoard = game.finished() || !onlineReady || onlineMovePending || game.turn() != onlineSide;
-      } else {
-        disableBoard = game.finished() || aiTurn() || paused || search != null;
+    for (int i = 0; i<boardSizeRows; i++){
+      for (int j = 0; j<boardSizeCol; j++){
+
+        Square square = squareValues[i][j];
+        Button button = squares[i][j];
+        String color =
+                square == selected
+                        //Color of the selected piece
+                        ? "#e5bb48"
+                        : destinations.contains(square)
+                        //Controls color of spaces a piece can move
+                        ? "#8fbf75"
+                        //Controls color of squares
+
+                        //#8c6260
+                        : ((j % boardSizeCol + i % boardSizeRows) % 2 == 0 ? "#8c6260" : "#f1ded0");
+
+        button.setText(symbol(game.piece(square)) + "\n" + square.name().toLowerCase());
+        button.setStyle(
+
+                //fx-text-fill is for the color of the text inside of the board
+                "-fx-font-size: 22; -fx-text-fill: #101010; -fx-background-color: "
+                        + color
+                        + "; -fx-background-radius: 0;");
+        button.setDisable(game.finished() || aiTurn() || paused || search != null);
+        boolean disableBoard;
+        if (onlineGame) {
+          disableBoard = game.finished() || !onlineReady || onlineMovePending || game.turn() != onlineSide;
+        } else {
+          disableBoard = game.finished() || aiTurn() || paused || search != null;
+        }
+        button.setDisable(disableBoard);
+
       }
-      button.setDisable(disableBoard);
     }
+
     // 3. Combine chess status with controller activity; only self-play can be paused.
     status.setText(game.status() + (paused ? " — paused" : search != null ? " — AI thinking" : "") + (onlineNote.isEmpty() ? "" : "\n" + onlineNote));
     pause.setDisable(!activeMode.equals("AI vs AI") || game.finished());

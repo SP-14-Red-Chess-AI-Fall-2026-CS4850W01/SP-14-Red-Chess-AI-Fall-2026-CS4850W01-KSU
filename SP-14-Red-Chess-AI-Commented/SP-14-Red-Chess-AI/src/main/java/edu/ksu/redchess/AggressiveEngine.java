@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.concurrent.CancellationException;
 
 
-public final class AggressiveEngine {
+public final class AggressiveEngine implements ChessEngine{
 
     Side humanSide;
     Side AISide;
@@ -143,7 +143,10 @@ public final class AggressiveEngine {
         }
         return score;
     }
-
+    @Override
+    public String toString(){
+        return "AggressiveEngine";
+    }
     /** Cooperates with Task.cancel(true); throwing unwinds all pending finally/undo blocks. */
     private void checkCancelled() {
         if (Thread.currentThread().isInterrupted()) throw new CancellationException();

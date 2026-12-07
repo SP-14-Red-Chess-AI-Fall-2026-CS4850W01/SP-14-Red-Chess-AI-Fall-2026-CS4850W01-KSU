@@ -8,7 +8,7 @@ import java.util.List;
 import java.util.concurrent.CancellationException;
 
 
-public class DefensiveEngine  {
+public class DefensiveEngine  implements ChessEngine{
 
     Side humanSide;
     Side AISide;
@@ -145,6 +145,10 @@ private int evaluate(Board board) {
     return score;
 }
 
+    @Override
+    public String toString(){
+        return "DefensiveEngine";
+    }
 /** Cooperates with Task.cancel(true); throwing unwinds all pending finally/undo blocks. */
 private void checkCancelled() {
     if (Thread.currentThread().isInterrupted()) throw new CancellationException();

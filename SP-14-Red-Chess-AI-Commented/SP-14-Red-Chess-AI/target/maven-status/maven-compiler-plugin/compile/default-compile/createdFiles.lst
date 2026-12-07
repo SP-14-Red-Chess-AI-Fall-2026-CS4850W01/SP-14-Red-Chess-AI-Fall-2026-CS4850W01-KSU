@@ -1,12 +1,12 @@
-networking\GameManager.class
 edu\ksu\redchess\MinimaxEngine$1.class
 networking\MultiplayerEngine.class
-edu\ksu\redchess\MinimaxEngine.class
 edu\ksu\redchess\GameSession.class
-edu\ksu\redchess\ChessApp$1.class
-networking\ChessServer.class
 networking\ServerMain.class
 networking\GameManager$GameRoom.class
-networking\GameMessage.class
 edu\ksu\redchess\ChessApp.class
+networking\GameManager.class
+edu\ksu\redchess\MinimaxEngine.class
+edu\ksu\redchess\ChessApp$1.class
+networking\ChessServer.class
+networking\GameMessage.class
 edu\ksu\redchess\ChessApp$2.class
