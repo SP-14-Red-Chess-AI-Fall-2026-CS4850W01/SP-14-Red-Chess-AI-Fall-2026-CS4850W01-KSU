@@ -40,7 +40,7 @@ Repository Link: https://github.com/SP-14-Red-Chess-AI-Fall-2026-CS4850W01/SP-14
 
 Presentation Link: (Tentative Youtube Link)
 
-Report Link: (Link to Final Report PDF)
+Report Link: https://drive.google.com/file/d/1NqAliXsIYCKP9edOzy63ZmsCV3kclCrr/view?usp=sharing
 
 ## Run locally
 
@@ -57,16 +57,20 @@ Use a desktop session to run JavaFX. Maven downloads the platform-specific JavaF
 
 Select a mode, human side, and AI search depth, then click **New Game**. Click a piece to highlight its legal destinations, then click a destination. Promotion offers all four pieces. Coordinate labels are printed on each square. Settings apply when a new game starts. AI self-play supports Pause/Resume. New Game cancels previous AI work and confirms before discarding an active game.
 
+For online PVP run ServerMain.java and have two instances of the main application running (mvn javafx:run in the terminal). Player 1 creates the online game and gives the IP and game ID to Player 2 to join by inputting these values in the menu.  
+
 The prototype supports legal moves, castling, en passant, promotion, checkmate, stalemate, and ChessLib draw detection. It automatically ends the game when ChessLib reports a draw; tournament claim-based draw handling is not implemented. Move history uses coordinate notation, not SAN. The AI uses negamax/minimax with alpha-beta pruning and material evaluation at depths 1–3. It is intentionally a basic student engine.
+
+
 
 ## Code ownership and next tasks
 
-| Component | File | Suggested owner | Next task |
+| Component | File | Owner | Next task |
 |---|---|---|---|
-| ChessLib boundary and live state | `GameSession.java` | Nicholas Lionetti | Expand rule/draw contract tests and status details |
-| AI search and evaluation | `MinimaxEngine.java` | Nathanael Tappin | Piece-square evaluation, move ordering, time limits |
-| JavaFX interface | `ChessApp.java` | Nicholas Spaulding | Extract controller, improve promotion dialog and board accessibility |
-| Testing and release | `ChessTest.java`, build workflow | Jose Cortes | Manual mode/cancellation tests and packaging |
+| Networking | `ChessServer.java` `GameManager.java` `GameMessage.java` `MultiplayerEngine.java` `ServerMain.java` | Nicholas Lionetti | Expand online integration to beyond same Wi-Fi |
+| AI search, Chess Engine, and evaluation | `MinimaxEngine.java` `ChessApp.java` `GameSession.java` | Nathanael Tappin | Create a move timer |
+| JavaFX interface, Aggressive and Defensive AI | `ChessEngine.java` `AggressiveEngine.java` `DefensiveEngine.java`| Nicholas Spaulding | Introduce black side orientation |
+| Testing and release | `ChessTest.java`, build workflow | Jose Cortes | Test defensive and aggressive engines and online PVP |
 
 These assignments follow the planning roles and can be changed by the team.
 
