@@ -36,11 +36,11 @@ Java 17 desktop prototype for CS4850, using JavaFX and ChessLib 1.3.7.
 </table>
 
 ## Links to our Documentation
-Repository Link: https://github.com/SP-14-Red-Chess-AI-Fall-2026-CS4850W01/SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU
+Repository Link: https://github.com/SP-14-Red-Chess-AI-Fall-2026-CS4850W01/SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU/
 
-Presentation Link: (Tentative Youtube Link)
+Presentation Link: https://youtu.be/K81K7ITdLPM
 
-Report Link: https://drive.google.com/file/d/1NqAliXsIYCKP9edOzy63ZmsCV3kclCrr/view?usp=sharing
+Report Link: https://sp-14-red-chess-ai-fall-2026-cs4850w01.github.io/SP-14-Red-Chess-AI-Fall-2026-CS4850W01-KSU/Final%20Report.docx.pdf
 
 ## Run locally
 
